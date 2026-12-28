@@ -275,6 +275,15 @@ h1, h2, h3, p { margin: 0; }
   margin-bottom: 16px;
 }
 
+/* UA version: blur zone covers 50% of the card height, slightly darker shade */
+html[lang="uk"] .card-shade {
+  height: 50%;
+  background: linear-gradient(to top, rgba(17, 22, 22, 0.90) 0%, rgba(17, 22, 22, 0.60) 55%, rgba(17, 22, 22, 0) 100%);
+}
+html[lang="uk"] .card:hover .card-shade {
+  background: linear-gradient(to top, rgba(17, 22, 22, 0.94) 0%, rgba(17, 22, 22, 0.66) 55%, rgba(17, 22, 22, 0) 100%);
+}
+
 /* Below 1440 px descriptions may wrap differently per card; reserve two lines
    so titles and CTAs line up across all three cards. At 1440 the Figma layout is kept. */
 @media (max-width: 1439px) {
