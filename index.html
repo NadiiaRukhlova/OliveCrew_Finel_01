@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OLIVE CREW — Interactive Desktop Homepage Prototype</title>
+  <meta name="claude:search" content="Interactive desktop homepage prototype for Olive Crew, a maritime recruitment agency. Visitors can switch between Ukrainian and English, see three hover-animated hero cards, a contract search panel with filters, and a quick contact form. Visual only, with no working navigation, search or form submission.">
+  <meta name="description" content="Olive Crew — recruitment for seafarers and shipowners. Desktop homepage prototype.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <a href="#" class="logo" aria-label="Olive Crew" data-noop>
+      <img src="assets/olive-crew-logo.svg" width="65" height="64" alt="Olive Crew">
+    </a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a href="#" class="nav-link" data-i18n="nav.shipowners" data-noop>Для судновласників</a>
+      <a href="#" class="nav-link" data-i18n="nav.seafarers" data-noop>Для моряків</a>
+      <a href="#" class="nav-link" data-i18n="nav.why" data-noop>Чому Olive Crew</a>
+      <a href="#" class="nav-link" data-i18n="nav.overview" data-noop>Огляд</a>
+      <a href="#" class="nav-link" data-i18n="nav.contact" data-noop>Контакти</a>
+    </nav>
+
+    <div class="lang-switch" role="group" data-i18n-aria="aria.lang" aria-label="Мова сайту">
+      <button type="button" class="lang-btn" data-lang="ua" aria-pressed="true">UA</button>
+      <span class="lang-divider" aria-hidden="true"></span>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-eyebrow" data-i18n="hero.eyebrow">Ваш надійний партнер у підборі морського персоналу.</p>
+      <h1 class="hero-title" id="hero-title" data-i18n="hero.headline">Люди, на яких можна покластися.</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Етичний підхід до підбору екіпажу · Прозорий процес · Кваліфіковані моряки</p>
+
+      <div class="cards">
+        <!-- Card 1 -->
+        <a href="#" class="card" data-noop>
+          <div class="card-media">
+            <img src="assets/photos/shipowners.jpg" alt="">
+          </div>
+          <div class="card-shade" aria-hidden="true"></div>
+          <div class="card-body">
+            <h2 class="card-title" data-i18n="card1.title">Для судновласників</h2>
+            <p class="card-desc" data-i18n="card1.desc">Знаходьте кваліфікованих фахівців для вашого флоту.</p>
+            <span class="card-cta"><span data-i18n="card1.cta">Переглянути послуги</span><span class="arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="#" class="card" data-noop>
+          <div class="card-media">
+            <img src="assets/photos/why-olive-crew.jpg" alt="">
+          </div>
+          <div class="card-shade" aria-hidden="true"></div>
+          <div class="card-body">
+            <h2 class="card-title" data-i18n="card2.title">Чому Olive Crew</h2>
+            <p class="card-desc" data-i18n="card2.desc">Дізнайтеся більше про наш підхід до співпраці.</p>
+            <span class="card-cta"><span data-i18n="card2.cta">Дізнатися більше</span><span class="arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="#" class="card" data-noop>
+          <div class="card-media">
+            <img src="assets/photos/seafarers.jpg" alt="">
+          </div>
+          <div class="card-shade" aria-hidden="true"></div>
+          <div class="card-body">
+            <h2 class="card-title" data-i18n="card3.title">Для моряків</h2>
+            <p class="card-desc" data-i18n="card3.desc">Досліджуйте можливості для вашого наступного контракту.</p>
+            <span class="card-cta"><span data-i18n="card3.cta">Знайти контракти</span><span class="arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ SEARCH ============ -->
+    <section class="search" aria-labelledby="search-title">
+      <div class="search-panel">
+        <div class="search-head">
+          <h2 class="search-title" id="search-title" data-i18n="search.title">Знайдіть свій наступний контракт.</h2>
+          <span class="counter" data-i18n="search.counter">24 відкриті контракти</span>
+        </div>
+        <p class="search-desc" data-i18n="search.desc">Перегляньте відкриті вакансії за посадою, типом судна та місяцем готовності до виходу в рейс.</p>
+
+        <div class="filters-row">
+          <div class="field">
+            <span class="field-label" data-i18n="search.rank">Посада</span>
+            <div class="select" aria-hidden="true">
+              <span class="select-value" data-i18n="search.rank.value">Усі посади</span>
+              <svg class="chevron" width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="#111616" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label" data-i18n="search.vessel">Тип судна</span>
+            <div class="select" aria-hidden="true">
+              <span class="select-value" data-i18n="search.vessel.value">Усі типи суден</span>
+              <svg class="chevron" width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="#111616" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label" data-i18n="search.availability">Доступність</span>
+            <div class="select" aria-hidden="true">
+              <span class="select-value" data-i18n="search.availability.value">Будь-коли</span>
+              <svg class="chevron" width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="#111616" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <a href="#" class="btn btn-olive" data-noop><span data-i18n="search.button">Переглянути контракти</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK CONTACT ============ -->
+    <section class="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <h2 class="contact-title" id="contact-title" data-i18n="contact.title">Не знайшли відповідний контракт?</h2>
+        <p class="contact-desc" data-i18n="contact.desc">Залиште свої контакти, і наша команда зв'яжеться з вами, щоб обговорити можливості працевлаштування.</p>
+
+        <div class="contact-form" aria-hidden="true">
+          <div class="form-row">
+            <div class="field">
+              <span class="field-label" data-i18n="contact.name">Ім'я</span>
+              <div class="input">
+                <span class="input-placeholder" data-i18n="contact.name.placeholder">Ваше ім'я</span>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field-label" data-i18n="contact.rank">Посада</span>
+              <div class="select">
+                <span class="select-value is-placeholder" data-i18n="contact.rank.placeholder">Оберіть посаду</span>
+                <svg class="chevron" width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="#111616" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field-label" data-i18n="contact.details">Контактні дані</span>
+              <div class="input">
+                <span class="input-placeholder" data-i18n="contact.details.placeholder">Email або телефон</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-dark" data-noop><span data-i18n="contact.button">Залишити контакти</span></a>
+          </div>
+          <p class="privacy" data-i18n="contact.privacy">Натискаючи кнопку, ви погоджуєтеся з Політикою конфіденційності.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-company">
+        <p class="footer-name" data-i18n="footer.company">Olive Crew Management Ltd</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Рекрутинг для моряків і судновласників.</p>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-label" data-i18n="footer.contact">КОНТАКТИ</p>
+        <a href="#" class="footer-link" data-noop>apply@olivecrew.com</a>
+      </div>
+      <div class="footer-social" data-i18n-aria="aria.social" aria-label="Соцмережі">
+        <a href="#" class="social" aria-label="LinkedIn" data-noop><img src="assets/icons/social-linkedin.svg" width="38" height="38" alt=""></a>
+        <a href="#" class="social" aria-label="Instagram" data-noop><img src="assets/icons/social-instagram.svg" width="38" height="38" alt=""></a>
+        <a href="#" class="social" aria-label="Facebook" data-noop><img src="assets/icons/social-facebook.svg" width="38" height="38" alt=""></a>
+      </div>
+    </div>
+    <div class="footer-divider" aria-hidden="true"></div>
+    <div class="footer-bottom">
+      <p class="footer-copy" data-i18n="footer.copyright">© 2026 Olive Crew Management Ltd. Ліцензована рекрутингова компанія.</p>
+      <p class="footer-legal" data-i18n="footer.legal">Terms of Service · Privacy Policy</p>
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
